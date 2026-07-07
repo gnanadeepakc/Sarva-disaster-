@@ -1,0 +1,25 @@
+# Core scraping
+pandas
+requests
+praw
+feedparser
+python-dotenv
+telethon
+
+# NLP & ML
+spacy
+geopy
+certifi
+sentence-transformers
+scikit-learn
+tqdm
+
+# Deep learning
+torch
+transformers
+datasets
+
+# Windows-specific notes (install separately after pip install):
+# 1. spaCy model:  python -m spacy download en_core_web_sm
+# 2. PyTorch:      install from https://pytorch.org/get-started/locally/
+#                  (pick your CUDA version or CPU-only)
